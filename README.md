@@ -69,6 +69,7 @@ General AI refers to the development of artificial intelligence that can perform
 - https://www.veed.io/
 - https://runwayml.com/
 - https://jitter.video/
+- https://www.lobbyclip.com/ — Two-photo duo clips; paid video generation with a conditional one-time trial, plus free photo-layout PNG downloads.
 - https://www.godaddy.com/studio
 - https://www.synthesia.io/
 - https://zubtitle.com/
